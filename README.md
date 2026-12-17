@@ -6,9 +6,9 @@ A current inner-source release will be released in next month. It includes Ether
 <br>As such, scanning is overall slower but with higher stability. 
 It is possible thanks to the following sponsors: 
 
-![ICSRange](https://img.shields.io/badge/ICSRange-ed691b?style=for-the-badge)
-![FFV](https://img.shields.io/badge/FFV-86be58?style=for-the-badge)
-![Egede ApS](https://img.shields.io/badge/Egede-d80100?style=for-the-badge)
+[![ICSRange](https://img.shields.io/badge/ICSRange-ed691b?style=for-the-badge)](https://www.icsrange.com/)
+[![FFV](https://img.shields.io/badge/FFV-86be58?style=for-the-badge)](https://ffv.dk/)
+[![Egede ApS](https://img.shields.io/badge/Egede-d80100?style=for-the-badge)](https://egede.co/)
  <br>
 <a href="https://www.icsrange.com/"><img src="PLCompliant/media/icsrange.png"></a>
 <a href="https://ffv.dk/"><img src="PLCompliant/media/ffv.png"></a>
