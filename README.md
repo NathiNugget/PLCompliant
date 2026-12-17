@@ -14,8 +14,7 @@ The upcoming release is possible thanks to the following sponsors:
 [![FFV](https://img.shields.io/badge/FFV-86be58?style=for-the-badge)](https://ffv.dk/)
 [![ICSRange](https://img.shields.io/badge/ICSRange-ed691b?style=for-the-badge)](https://www.icsrange.com/) <br>
 <a href="https://egede.co/"><img src="PLCompliant/media/egede.png" height="100px"></a>
-<a href="https://ffv.dk/"><img src="PLCompliant/media/ffv.png" height="100px"></a><br>
-<a href="https://www.icsrange.com/"><img src="PLCompliant/media/icsrange.png" height="100px"></a><br>
+<a href="https://ffv.dk/"><img src="PLCompliant/media/ffv.png" height="100px"></a> <a href="https://www.icsrange.com/"><img src="PLCompliant/media/icsrange.png" height="100px" display="inline"></a><br>
 
 
 ## How the application looks 
