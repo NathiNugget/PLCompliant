@@ -2,8 +2,23 @@
 
 This project is for reading firmware versions on embedded PLCs in industrial environments. You need .NET Runtime 9 in order to run this application.
 
+A current inner-source release will be released in next month. It includes EtherNet/IP-enumeration as well as several changes to the network-stack of the app. 
+<br>As such, scanning is overall slower but with higher stability. 
+It is possible thanks to the following sponsors: 
+
+![ICSRange](https://img.shields.io/badge/ICSRange-ed691b?style=for-the-badge)
+![FFV](https://img.shields.io/badge/FFV-86be58?style=for-the-badge)
+![Egede ApS](https://img.shields.io/badge/Egede-d80100?style=for-the-badge)
+ <br>
+<a href="https://www.icsrange.com/"><img src="PLCompliant/media/icsrange.png"></a>
+<a href="https://ffv.dk/"><img src="PLCompliant/media/ffv.png"></a>
+
+<a href="https://egede.co/"><img src="PLCompliant/media/egede.png"></a>
+
+
+## How the application looks 
 This is how the application looks while running (do mind the GIF-compression, though!)
-![swag](PLCompliant/media/output.gif)
+![GIF-view of running app](PLCompliant/media/output.gif)
 
 ## Debugging or cloning the project
 If you want to test or debug the application, please clone the repository to %USERPROFILE%/source/repos on your Windows system (or just your user directory if cloning using Visual Studio's built in Git manager). If you want to properly run the application, unit tests or UI test automation, please program a Modicon M340 and set it to IP 192.168.123.100 as well as a Siemens S7-PLC with a 1200-series CPU and set it to IP 192.168.123.99.
